@@ -2,6 +2,7 @@
 
 > **Version:** 2024-2025 Edition | **Last Updated:** February 2026  
 > **Target Audience:** Software Engineers, Architects, DevOps Engineers preparing for technical interviews
+> <br/>**Initially Posted On:** https://medium.com/@abchatterjee7/design-patterns-for-microservices-e40b0d51e213
 
 ---
 
@@ -115,6 +116,8 @@ Each business capability can be thought of as a service, but business-oriented r
 └─────────────────────────────────────────────────────────────┘
 ```
 
+![](images/1.png)
+
 ---
 
 ### 2. Decompose by Sub-domain
@@ -140,10 +143,10 @@ DDD breaks the whole domain model into sub-domains. Each sub-domain has a model,
 │                  DOMAIN-DRIVEN DESIGN                    │
 ├──────────────────────────────────────────────────────────┤
 │                                                          │
-│  ┌─────────────────┐    ┌─────────────────┐              │
-│  │   Sub-Domain    │───▶│ Bounded Context │              │
-│  │   (Core Domain) │    │   (Service)     │              │
-│  └─────────────────┘    └─────────────────┘              │
+│  ┌────────────────┐       ┌─────────────────┐            │
+│  │  Sub-Domain    │ ───▶  │ Bounded Context │            │
+│  │  (Core Domain) │       │   (Service)     │            │
+│  └────────────────┘       └─────────────────┘            │
 │                                                          │
 │  ┌────────────────────────────────────────────────────┐  │
 │  │                    MICROSERVICE                    │  │
@@ -159,6 +162,7 @@ DDD breaks the whole domain model into sub-domains. Each sub-domain has a model,
 
 > ⚠️ **Note:** Identifying sub-domains is not easy. It requires understanding the business and analyzing organizational structure.
 
+![](images/2.png)
 ---
 
 ### 3. Strangler Pattern
@@ -204,7 +208,7 @@ Phase 3: Complete Migration
 │           [MONOLITH SHUT DOWN]                   │
 └──────────────────────────────────────────────────┘
 ```
-
+![](images/3.png)
 ---
 
 ## Integration Patterns
@@ -255,6 +259,7 @@ An **API Gateway** is the single point of entry for any microservices call.
 
 > 💡 **Note:** Also supports **Canary Deployment** (partial load) and **Blue/Green Deployment** via Load Balancer.
 
+![](images/4.png)
 ---
 
 ### 5. Aggregator Pattern
@@ -298,7 +303,7 @@ The **Aggregator pattern** aggregates data from different services and sends fin
 │                 (to Client)                                  │
 └──────────────────────────────────────────────────────────────┘
 ```
-
+![](images/5.png)
 ---
 
 ### 6. Client-Side UI Composition Pattern
@@ -342,7 +347,7 @@ Design UI as a **skeleton** with multiple sections/regions. Each section makes a
 │  └──────────────┘  └──────────────┘  └──────────────┘      │
 └────────────────────────────────────────────────────────────┘
 ```
-
+![](images/6.png)
 ---
 
 ## Database Patterns
@@ -405,7 +410,7 @@ Each microservice should have a separate database ID for access control.
 │                                                             │
 └─────────────────────────────────────────────────────────────┘
 ```
-
+![](images/7.jpg)
 ---
 
 ### 8. Shared Database per Service
@@ -445,6 +450,8 @@ Database-per-service is ideal for green-field applications with DDD. But for mon
 │  ⚠️  MAXIMUM 2-3 SERVICES PER DATABASE                      │
 └─────────────────────────────────────────────────────────────┘
 ```
+
+![](images/8.png)
 
 ---
 
@@ -490,6 +497,8 @@ With database-per-service, querying joint data from multiple services is not pos
 │   ✓ Performance (materialized views for complex queries)    │
 └─────────────────────────────────────────────────────────────┘
 ```
+
+![](images/9.jpg)
 
 ---
 
@@ -566,7 +575,7 @@ Each request has a compensating request executed when the request fails.
 │   Orchestrator coordinates the entire transaction flow      │
 └─────────────────────────────────────────────────────────────┘
 ```
-
+![](images/10.jpg)
 ---
 
 ## Observability Patterns
@@ -621,7 +630,9 @@ Application with multiple service instances running on multiple machines. Reques
 │                                                            │
 └────────────────────────────────────────────────────────────┘
 ```
-
+![](images/11.png)
+---
+![](images/11a.png)
 ---
 
 ### 12. Performance Metrics
@@ -668,7 +679,7 @@ With increased service portfolio, critical to monitor transactions, identify pat
 │   - JVM metrics (GC, heap, threads)                         │
 └─────────────────────────────────────────────────────────────┘
 ```
-
+![](images/12.png)
 ---
 
 ### 13. Distributed Tracing
@@ -697,11 +708,11 @@ Service must:
 │                                                             │
 │  Request ID: abc-123-xyz                                    │
 │                                                             │
-│  Client ───────▶ API Gateway ────▶ Service A                │
+│  Client ───────▶ API Gateway ────▶ Service A               │
 │       │              │                │                     │
 │       │              │                │                     │
 │       │              │                ▼                     │
-│       │              │           Service B ────▶ Service C  │
+│       │              │           Service B ────▶ Service C │
 │       │              │                │                     │
 │       │              │                ▼                     │
 │       │              │           Service D                  │
@@ -724,7 +735,7 @@ Service must:
 │                                                             │
 └─────────────────────────────────────────────────────────────┘
 ```
-
+![](images/13.png)
 ---
 
 ### 14. Health Check
@@ -783,7 +794,7 @@ Each service needs a **/health** endpoint to check application health.
 │                                                             │
 └─────────────────────────────────────────────────────────────┘
 ```
-
+![](images/14.png)
 ---
 
 ## Cross-Cutting Concern Patterns
@@ -842,7 +853,7 @@ Service calls other services and databases. Endpoint URLs and config properties 
 │                                                             │
 └─────────────────────────────────────────────────────────────┘
 ```
-
+![](images/15.jpg)
 ---
 
 ### 16. Service Discovery Pattern
@@ -907,6 +918,9 @@ With container technology:
 ```
 
 > 💡 **2024 Update:** Kubernetes built-in service discovery often replaces Eureka in cloud-native deployments.
+
+![](images/16.png)
+
 
 ---
 
@@ -1060,7 +1074,7 @@ TimeLimiterConfig config = TimeLimiterConfig.custom()
     .cancelRunningFuture(true)
     .build();
 ```
-
+![](images/17.jpg)
 ---
 
 ### 18. Blue-Green Deployment Pattern
@@ -1122,7 +1136,7 @@ With microservices, stopping all services to deploy enhanced version causes huge
 │   Tools: Kubernetes, AWS CodeDeploy, Spinnaker, Argo CD     │
 └─────────────────────────────────────────────────────────────┘
 ```
-
+![](images/18.png)
 ---
 
 ## Other Important Patterns
@@ -1183,7 +1197,7 @@ Segregating functionalities into a separate process. A sidecar is attached to a 
 │                                                             │
 └─────────────────────────────────────────────────────────────┘
 ```
-
+![](images/19.jpg)
 ---
 
 ### 20. Chained Microservice Design Pattern
@@ -1222,7 +1236,7 @@ Produces a single consolidated response. Request received by Service A communica
 │                                                             │
 └─────────────────────────────────────────────────────────────┘
 ```
-
+![](images/20.png)
 ---
 
 ### 21. Branch Microservice Design Pattern
@@ -1277,7 +1291,7 @@ Extends Aggregator pattern. Allows simultaneous response processing from two (li
 │                                                              │
 └──────────────────────────────────────────────────────────────┘
 ```
-
+![](images/21.png)
 ---
 
 ### 22. Asynchronous Messaging Design Pattern
@@ -1327,7 +1341,8 @@ REST is synchronous and blocking. Some architectures use **message queues** inst
 │   Tools: Apache Kafka, RabbitMQ, AWS SQS, Azure Event Hubs   │
 └──────────────────────────────────────────────────────────────┘
 ```
-
+![](images/22.png)
+![](images/22a.png)
 ---
 
 ### 23. Event Sourcing Pattern
@@ -1397,6 +1412,10 @@ Traditional CRUD approach limitations:
 - Real-time consistency required
 - No audit trail needed
 - Low occurrence of conflicting updates
+
+---
+
+![](images/23.jpg)
 
 ---
 
@@ -1470,6 +1489,8 @@ Traditional CRUD approach limitations:
 │                                                             │
 └─────────────────────────────────────────────────────────────┘
 ```
+
+![](images/24.png)
 
 ---
 

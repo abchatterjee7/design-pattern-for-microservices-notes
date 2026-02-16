@@ -85,6 +85,6 @@ End-to-end request tracking across multiple services.
 │                                                                 │
 └─────────────────────────────────────────────────────────────────┘
 ```
-
+![](13.png)
 ## Use in Interview
 Explain the importance of context propagation and trace IDs in microservices.

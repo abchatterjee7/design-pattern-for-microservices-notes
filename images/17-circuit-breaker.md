@@ -92,6 +92,6 @@ Fail-fast mechanism to prevent cascading failures.
 │                                                                 │
 └─────────────────────────────────────────────────────────────────┘
 ```
-
+![](17.jpg)
 ## Use in Interview
 Explain the three states and configuration parameters. Discuss fallback strategies.

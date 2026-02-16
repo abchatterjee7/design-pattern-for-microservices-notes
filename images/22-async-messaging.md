@@ -111,6 +111,7 @@ Non-blocking communication using message queues.
 │                                                                 │
 └─────────────────────────────────────────────────────────────────┘
 ```
-
+![](22.png)
+![](22a.png)
 ## Use in Interview
 Explain when to use sync vs async and message broker selection criteria.

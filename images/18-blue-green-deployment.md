@@ -102,6 +102,6 @@ Zero-downtime deployment using parallel environments.
 │                                                                 │
 └─────────────────────────────────────────────────────────────────┘
 ```
-
+![](18.png)
 ## Use in Interview
 Explain zero-downtime deployment strategies and rollback procedures.

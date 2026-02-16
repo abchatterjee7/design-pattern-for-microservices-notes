@@ -45,5 +45,7 @@ This diagram shows an e-commerce application decomposed into microservices based
 - Independent deployment
 - Technology agnostic (could be different languages/frameworks)
 
+![](1.png)
+
 ## Use in Interview
 Explain how you identified business capabilities through domain analysis and user journey mapping.

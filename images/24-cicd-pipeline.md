@@ -148,6 +148,6 @@ Automated build, test, and deployment pipeline.
 │                                                                 │
 └─────────────────────────────────────────────────────────────────┘
 ```
-
+![](24.png)
 ## Use in Interview
 Explain difference between CI, CD, and GitOps. Discuss deployment strategies.

@@ -101,6 +101,6 @@ Dynamic service location and load balancing.
 │                                                                 │
 └─────────────────────────────────────────────────────────────────┘
 ```
-
+![](16.png)
 ## Use in Interview
 Explain when to use each approach and benefits of service discovery.

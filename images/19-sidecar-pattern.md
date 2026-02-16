@@ -99,6 +99,6 @@ Separate process handling cross-cutting concerns alongside main application.
 │                                                                 │
 └─────────────────────────────────────────────────────────────────┘
 ```
-
+![](19.jpg)
 ## Use in Interview
 Explain benefits of separating infrastructure concerns from business logic.

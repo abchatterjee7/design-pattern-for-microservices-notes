@@ -65,5 +65,7 @@ Each microservice has its own private database.
 - Joining data requires API calls
 - Transaction management (use Saga pattern)
 
+![](7.jpg)
+
 ## Use in Interview
 Explain trade-offs and when to use shared database vs separate databases.

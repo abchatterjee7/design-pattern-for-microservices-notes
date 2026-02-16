@@ -68,5 +68,7 @@ This diagram illustrates the API Gateway as a single entry point for all microse
 - AWS API Gateway, Azure API Management
 - Spring Cloud Gateway
 
+![](4.png)
+
 ## Use in Interview
 Explain how API Gateway simplifies client interactions and handles cross-cutting concerns.

@@ -83,5 +83,7 @@ Separates read and write operations for better scalability and performance.
 └─────────────────────────────────────────────────────────────────┘
 ```
 
+![](9.jpg)
+
 ## Use in Interview
 Explain when CQRS is beneficial and the complexity it adds.

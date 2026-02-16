@@ -57,5 +57,7 @@ Multiple services sharing a single database (use with caution).
 └─────────────────────────────────────────────────────────────────┘
 ```
 
+![](8.png)
+
 ## Use in Interview
 Explain why this is an anti-pattern and how to migrate away from it.

@@ -89,6 +89,7 @@ Centralized collection and analysis of logs from all services.
 │                                                                 │
 └─────────────────────────────────────────────────────────────────┘
 ```
-
+![](images/11.png)
+![](images/11a.png)
 ## Use in Interview
 Explain the importance of distributed tracing IDs in logs for debugging.

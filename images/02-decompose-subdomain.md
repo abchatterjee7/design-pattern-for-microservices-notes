@@ -60,5 +60,7 @@ This diagram illustrates Domain-Driven Design (DDD) concepts for decomposing mic
 - Context mapping defines relationships between contexts
 - Aligns services with business domains
 
+![](2.png)
+
 ## Use in Interview
 Explain how DDD helps identify service boundaries and avoid shared models across services.

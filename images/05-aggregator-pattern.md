@@ -85,5 +85,7 @@ This diagram shows how the Aggregator pattern combines data from multiple servic
 - Can apply business logic during aggregation
 - Trade-off: additional network hop
 
+![](5.png)
+
 ## Use in Interview
 Explain when to use Composite Service vs API Gateway for aggregation.

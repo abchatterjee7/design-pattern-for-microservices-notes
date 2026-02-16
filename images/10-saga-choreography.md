@@ -80,5 +80,7 @@ Event-driven coordination of distributed transactions without central orchestrat
 └─────────────────────────────────────────────────────────────────┘
 ```
 
+![](images/10.jpg)
+
 ## Use in Interview
 Compare with Orchestration approach and explain when to use each.

@@ -100,6 +100,6 @@ Externalizing configuration from application code.
 │                                                                 │
 └─────────────────────────────────────────────────────────────────┘
 ```
-
+![](15.jpg)
 ## Use in Interview
 Explain 12-Factor App configuration principle and benefits of externalizing config.

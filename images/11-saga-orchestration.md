@@ -88,6 +88,5 @@ Central coordinator manages distributed transaction workflow.
 │                                                                 │
 └─────────────────────────────────────────────────────────────────┘
 ```
-
 ## Use in Interview
 Compare with Choreography and explain trade-offs between the two approaches.

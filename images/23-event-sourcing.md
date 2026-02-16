@@ -111,6 +111,6 @@ Storing state changes as sequence of events.
 │                                                                 │
 └─────────────────────────────────────────────────────────────────┘
 ```
-
+![](23.jpg)
 ## Use in Interview
 Explain benefits of audit trail and when event sourcing adds value.

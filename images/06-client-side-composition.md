@@ -67,5 +67,7 @@ This diagram illustrates Single Page Application (SPA) with micro-frontends comp
 - Supports independent deployment of UI components
 - Reduces backend coupling
 
+![](6.png)
+
 ## Use in Interview
 Explain how micro-frontends enable team autonomy and parallel development.

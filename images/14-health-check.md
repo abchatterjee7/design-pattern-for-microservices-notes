@@ -91,6 +91,6 @@ Service health monitoring for load balancers and orchestrators.
 │                                                                 │
 └─────────────────────────────────────────────────────────────────┘
 ```
-
+![](images/14.png)
 ## Use in Interview
 Explain the difference between liveness and readiness probes.

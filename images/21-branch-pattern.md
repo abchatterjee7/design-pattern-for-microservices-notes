@@ -99,6 +99,6 @@ Parallel processing paths based on conditions or business logic.
 │                                                                 │
 └─────────────────────────────────────────────────────────────────┘
 ```
-
+![](21.png)
 ## Use in Interview
 Explain dynamic routing and when to use different branches vs unified processing.

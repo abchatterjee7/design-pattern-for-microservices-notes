@@ -75,6 +75,6 @@ Sequential synchronous processing through service chain.
 │                                                                 │
 └─────────────────────────────────────────────────────────────────┘
 ```
-
+![](20.png)
 ## Use in Interview
 Explain when to use chaining vs async messaging. Discuss timeout handling.

@@ -84,5 +84,7 @@ This diagram shows the incremental migration from monolith to microservices usin
 - API Gateway routes traffic appropriately
 - Old and new systems coexist during transition
 
+![](3.png)
+
 ## Use in Interview
 Explain how you'd migrate a legacy system without big-bang deployment and downtime.
